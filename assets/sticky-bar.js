@@ -7,7 +7,7 @@
   var st = document.createElement('style'); st.textContent = css; document.head.appendChild(st);
   /* Dùng đúng link Telegram mà trang đang dùng, để số đo không lệch. */
   var first = document.querySelector('a[href*="t.me/"]');
-  var tg = first ? first.getAttribute('href') : 'https://t.me/black_goldmarket';
+  var tg = first ? first.getAttribute('href') : 'https://t.me/+SZITu2vhCUViODk1';
   var bar = document.createElement('div');
   bar.className = 'bgm-sticky'; bar.id = 'bgmSticky'; bar.setAttribute('role', 'region'); bar.setAttribute('aria-label', 'Quick links');
   bar.innerHTML = '<a class="s-tg" href="' + tg + '" target="_blank" rel="noopener">Join free on Telegram<span hidden> sticky</span></a>' +
