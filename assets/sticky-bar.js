@@ -13,7 +13,7 @@
   bar.className = 'bgm-sticky'; bar.id = 'bgmSticky'; bar.setAttribute('role', 'region'); bar.setAttribute('aria-label', 'Quick links');
   bar.innerHTML = '<a class="s-tg" href="' + tg + '" target="_blank" rel="noopener">Join free Telegram<span hidden> sticky</span></a>' +
                   '<a class="s-gift" href="/blueprint/">Free Blueprint<span hidden> sticky</span></a>' +
-                  (/^\/vip\//.test(location.pathname) ? '' : '<a class="s-vip" href="/vip/#tickets">VIP<span hidden> sticky</span></a>');
+                  (/^\/premium\//.test(location.pathname) ? '' : '<a class="s-vip" href="/premium/">VIP<span hidden> sticky</span></a>');
   document.body.appendChild(bar);
   document.body.classList.add('has-bgm-sticky');
   /* Hiện sau khi khách cuộn một chút, không che phần đầu trang. */
