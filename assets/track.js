@@ -15,11 +15,16 @@
     var href = a.getAttribute('href') || '';
     var text = (a.textContent || '').replace(/\s+/g, ' ').trim().slice(0, 80);
 
-    if (href.indexOf('t.me/') !== -1) {
+    if (href.indexOf('Raphael_TraderGoldFx') !== -1) {
+      // DM to buy a VIP ticket: the step closest to a sale (mark as key event in GA4)
+      var card = a.closest ? a.closest('article, .premium-card, [data-tier]') : null;
+      var tier = (a.getAttribute('data-tier') || (card && (card.getAttribute('data-tier') || (card.querySelector('h2, h3') || {}).textContent)) || '').replace(/\s+/g, ' ').trim().slice(0, 40);
+      send('vip_dm_click', { tier: tier, link_text: text, page: page });
+    } else if (href.indexOf('t.me/') !== -1) {
       send('telegram_click', { link_url: href, link_text: text, page: page });
     } else if (href.indexOf('/blueprint') !== -1) {
       send('cta_gift_click', { gift: 'blueprint', link_text: text, page: page });
-    } else if (href.indexOf('/vip') !== -1) {
+    } else if (href.indexOf('/vip') !== -1 || href.indexOf('/premium') !== -1) {
       send('cta_vip_click', { link_text: text, page: page });
     } else if (href.indexOf('/book') !== -1) {
       send('cta_book_click', { link_text: text, page: page });
