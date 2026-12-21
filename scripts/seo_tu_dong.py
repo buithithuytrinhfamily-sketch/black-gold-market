@@ -3,7 +3,8 @@
 
 Moi lan chay, voi MOI bai viet (trang co JSON-LD Article/BlogPosting):
   1. og:image:alt + twitter:image:alt = tieu de chia se (og:title).
-  2. Dong "Last updated: <ngay>" hien duoi ten tac gia, lay tu dateModified
+  2. sameAs cho tac gia (kenh YouTube, Instagram, Telegram that).
+  3. Dong "Last updated: <ngay>" hien duoi ten tac gia, lay tu dateModified
      (khong co thi lay datePublished).
 Va sinh file llms.txt (to gioi thieu web cho AI) tu sitemap.xml.
 
@@ -16,6 +17,10 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITES = {
     "blackgoldmarket.us": ("Black Gold Market", "Gold trading journal by Raphael. Protect. Master. Grow."),
     "rextradingsignal.com": ("REX Trading Signal", "Gold trading run like a business, written by Rex."),
+}
+SAMEAS = {
+    "blackgoldmarket.us": ["https://www.youtube.com/@black.gold.market-v6z", "https://www.instagram.com/black.gold.market", "https://t.me/s/BLACK_GOLDMARKET"],
+    "rextradingsignal.com": ["https://www.youtube.com/@REXTradingSignal1", "https://www.instagram.com/rextradingsignalss", "https://www.facebook.com/rextradingsignal", "https://t.me/s/REXTradingSignal"],
 }
 MONTHS = ["January","February","March","April","May","June","July","August","September","October","November","December"]
 
@@ -43,6 +48,13 @@ def fix_page(path):
         b = re.sub(r'\n?<meta (?:property|name)="(?:og|twitter):image:alt"[^>]*>', "", b)
         tag = '\n<meta property="og:image:alt" content="%s">\n<meta name="twitter:image:alt" content="%s">' % (title, title)
         b = re.sub(r'(<meta property="og:image" [^>]*>)', lambda m: m.group(1) + tag, b, count=1)
+    same = SAMEAS.get(DOM)
+    if same:
+        def add_same(m):
+            if "sameAs" in m.group(0):
+                return m.group(0)
+            return m.group(1) + ', "sameAs": ' + json.dumps(same) + "}"
+        b = re.sub(r'("author"\s*:\s*\{\s*"@type"\s*:\s*"Person"[^{}]*?)\}', add_same, b)
     d = ld_dates(b)
     if d and 'class="byline' in b:
         y, mo, da = d.split("-")
@@ -87,8 +99,11 @@ def build_llms(dom):
         return True, len(arts)
     return False, len(arts)
 
+DOM = None
+
 if __name__ == "__main__":
     dom = domain()
+    DOM = dom
     n = 0
     for dp, dn, fn in os.walk(ROOT):
         dn[:] = [d for d in dn if not d.startswith(".") and d not in ("node_modules",)]
