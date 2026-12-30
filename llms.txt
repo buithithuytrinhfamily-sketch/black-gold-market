@@ -3,6 +3,7 @@
 > Gold trading journal by Raphael. Protect. Master. Grow. Education only, not financial advice.
 
 ## Key pages
+- [Black Gold Market Official Telegram Channel and Contacts](https://blackgoldmarket.us/official-channel/): The official Black Gold Market Telegram channel is @BLACK_GOLDMARKET. Find the public contact, official pages, how we earn money, and what to check first.
 - [Black Gold Market | Learn Gold Trading & Market Insights](https://blackgoldmarket.us/): Black Gold Market is Raphael's XAU/USD community, free daily gold analysis and trade ideas with the reasoning behind them, plus an optional Premium. Built on discipline and defined risk. Trading is high-risk; no profit is promised.
 - [About Raphael, Founder of Black Gold Market](https://blackgoldmarket.us/about.html): Who runs Black Gold Market and how. Raphael's approach to gold: protect capital first, read the macro backdrop second, and grow slowly as a result. What the channel is, what it refuses to be, and where to start reading.
 - [Analysis & market preparation | Black Gold Market](https://blackgoldmarket.us/analysis/): Read original guides to event preparation, scenario planning and reviewing your trading process.
@@ -12,7 +13,6 @@
 - [Free: The Sustainable Trader's Blueprint, BLACK·GOLD MARKET](https://blackgoldmarket.us/blueprint/): The Sustainable Trader's Blueprint, why you hold losers and cut winners, the Risk:Reward formula that fixes it, and the routine that turns lucky streaks into a repeatable process. Free PDF from Black Gold Market.
 - [The Long Game, Flipbook](https://blackgoldmarket.us/book/the-long-game/): Read The Long Game, the free Black Gold Market book on trading gold as a long term business instead of a race.
 - [Black Gold Market community | Black Gold Market](https://blackgoldmarket.us/community/): Follow the existing Telegram channel for gold market discussion and the reasoning behind posted setups.
-- [Black Gold Market Official Telegram Channel and Contacts](https://blackgoldmarket.us/official-channel/): The official Black Gold Market Telegram channel is @BLACK_GOLDMARKET. Find the public contact, official pages, how we earn money, and what to check first.
 - [Contact Black Gold Market | Black Gold Market](https://blackgoldmarket.us/contact/): Use the existing community channel to find its current contact options.
 - [Economic calendar | Black Gold Market](https://blackgoldmarket.us/economic-calendar/): Check event times, currencies and reported figures in the TradingView calendar. Confirm the displayed time zone before planning a session.
 - [Frequently asked questions | Black Gold Market](https://blackgoldmarket.us/faq/): How the learning resources, market displays and community work.
@@ -33,7 +33,6 @@
 - [Fibonacci and pivot levels | Black Gold Market](https://blackgoldmarket.us/learn/forex/fibonacci-and-pivot-levels/): Forex academy · Technical toolkit
 - [From study to a demo routine | Black Gold Market](https://blackgoldmarket.us/learn/forex/from-study-to-a-demo-routine/): Forex academy · Due diligence
 - [Gold, the dollar and real yields | Black Gold Market](https://blackgoldmarket.us/learn/forex/gold-the-dollar-and-real-yields/): Forex academy · Intermarket context
-- [Heikin Ashi, waves and harmonics | Black Gold Market](https://blackgoldmarket.us/learn/forex/heikin-ashi-waves-and-harmonics/): Forex academy · Advanced chart reading
 
 ## Articles
 - [Allocated vs Unallocated Gold: What You Actually Own](https://blackgoldmarket.us/journal/allocated-vs-unallocated-gold.html): Allocated vs unallocated gold is the difference between a numbered bar and a claim on a counterparty. LBMA rules put a Good Delivery bar at 350 to 430 fine ounces.
@@ -58,7 +57,7 @@
 - [How Do Bullion Dealers Make Money, and What the Round Trip Costs You](https://blackgoldmarket.us/journal/how-do-bullion-dealers-make-money.html): How do bullion dealers make money: on the gap between two prices and on turning a 400 ounce bar into coins. The round trip runs 4.5 to 14.5 per cent by product size.
 - [How Do Gold Buyers Make a Profit](https://blackgoldmarket.us/journal/how-do-gold-buyers-make-a-profit.html): How do gold buyers make a profit: the spread is the whole model, and the dealer's round trip take is the same number as the rise you need before you are level. The arithmetic.
 - [How Do You Calculate Risk Reward Ratio, and What the Answer Costs](https://blackgoldmarket.us/journal/how-do-you-calculate-risk-reward-ratio.html): How do you calculate risk reward ratio: reward distance divided by risk distance. At 1:5 the typical worst losing streak is 19 trades, on exactly the same edge as 1:1.
-- [How Gold Behaves in the New York Session](https://blackgoldmarket.us/journal/how-gold-behaves-in-the-new-york-session.html): The New York session is where most US data lands and where gold's heaviest volume of the day sits. How the session is shaped, why it changes character after London closes, and why more movement is not more opportunity.
+- [Gold in the New York Session: Hours, Volume and Risk](https://blackgoldmarket.us/journal/how-gold-behaves-in-the-new-york-session.html): The New York session runs from about 13:00 to 22:00 GMT. When gold is busiest, what changes after London closes, and why big moves can mislead.
 - [How Gold ETF Flows Affect the Price of Gold](https://blackgoldmarket.us/journal/how-gold-etf-flows-affect-the-price-of-gold.html): How gold ETF flows affect the price of gold: funds sold a net 45 tonnes in the second quarter of 2026 while central banks bought 289 tonnes, against total supply of 1,268.9 tonnes. The ETF line is the smallest and the only one that can reverse inside a quarter, a swing worth 7.1 per cent of a quarter's supply.
 - [How Inflation Affects the Price of Gold](https://blackgoldmarket.us/journal/how-inflation-affects-the-price-of-gold.html): Inflation quietly eats the value of cash, and that is a big part of why gold has long been used as a store of value. Here is how inflation shapes the price of gold, and why it is a slow tendency, not a signal to trade.
 - [How Interest Rates Affect the Price of Gold](https://blackgoldmarket.us/journal/how-interest-rates-affect-the-price-of-gold.html): Why does gold fall when rates rise and steady when rates are cut? A calm, risk-first look at real interest rates, opportunity cost, the dollar and bond yields, and why the link is a tendency, not a guarantee.

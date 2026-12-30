@@ -6,6 +6,7 @@ Moi lan chay, voi MOI bai viet (trang co JSON-LD Article/BlogPosting):
   2. sameAs cho tac gia (kenh YouTube, Instagram, Telegram that).
   3. Dong "Last updated: <ngay>" hien duoi ten tac gia, lay tu dateModified
      (khong co thi lay datePublished).
+  4. Cho Google hien anh lon (max-image-preview:large), bo qua trang da co the robots, vd noindex.
 Va sinh file llms.txt (to gioi thieu web cho AI) tu sitemap.xml.
 
 Chay duoc nhieu lan, khong nhan doi. Chi dung thu vien chuan.
@@ -43,6 +44,8 @@ def fix_page(path):
     if not is_article(b):
         return False
     o = b
+    if not re.search(r'<meta[^>]+name=["\']robots["\']', b):
+        b = re.sub(r'(<meta name="viewport"[^>]*>)', r'\1\n<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">', b, count=1)
     title = meta(b, "og:title")
     if title and '<meta property="og:image" ' in b:
         b = re.sub(r'\n?<meta (?:property|name)="(?:og|twitter):image:alt"[^>]*>', "", b)
@@ -89,6 +92,7 @@ def build_llms(dom):
         dsc = html.unescape(meta(b, "description") or "").strip()
         line = "- [%s](%s)%s" % (t, u, (": " + dsc) if dsc else "")
         (arts if is_article(b) else pages).append(line)
+    pages.sort(key=lambda l: "/official-channel/" not in l)  # trang kenh chinh thuc luon dung dau
     out = "# %s\n\n> %s Education only, not financial advice.\n\n## Key pages\n%s\n\n## Articles\n%s\n" % (
         name, desc, "\n".join(pages[:30]), "\n".join(arts))
     out = out.replace("\u2014", ",")
