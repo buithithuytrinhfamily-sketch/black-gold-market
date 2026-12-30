@@ -1,0 +1,10 @@
+/* Mục lời thành viên, 30/12/2026 */
+.ms{background:#fbf3e8;color:#20160c;padding:64px 0}.ms-in{max-width:1184px;margin:0 auto;padding:0 24px;box-sizing:border-box}
+.ms-head{display:flex;justify-content:space-between;align-items:baseline;gap:20px;margin:0 0 26px}.ms .ms-head h2{margin:0;font-family:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;font-size:clamp(28px,3vw,36px);line-height:1.15;color:#20160c!important}
+.ms-head a{white-space:nowrap;color:#7a5310;font-weight:600}
+.ms-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px}.ms-page .ms-grid{margin:28px 0}
+.ms-card{margin:0;min-width:0}.ms-card video{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;background:#111}.ms-card video:fullscreen{object-fit:contain}
+.ms-card q{display:block;font-family:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;font-size:20px;line-height:1.35;margin:16px 0 8px;text-wrap:balance}.ms-card figcaption{text-align:left;color:inherit;font-size:15px}.ms-card figcaption span{font-size:14px;opacity:.78}
+.ms-note{font-size:14px!important;line-height:1.6;max-width:92ch;margin:28px 0 0!important;opacity:.82;color:inherit!important}
+.ms-one{max-width:340px;margin:18px 0 30px!important}
+@media(max-width:760px){.ms{padding:48px 0}.ms-in{padding:0 20px}.ms:not(.ms-page) .ms-grid{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 -20px;padding:0 20px 8px}.ms:not(.ms-page) .ms-card{flex:0 0 78%;scroll-snap-align:center}.ms-page .ms-grid{grid-template-columns:minmax(0,1fr)}.ms-head{flex-wrap:wrap}}
