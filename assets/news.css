@@ -1,0 +1,38 @@
+/* Trang chủ kiểu báo, 30/12/2026. Thẻ trong #journal .j-grid tự xếp chỗ theo thứ tự: 1 bài lớn, 4 bài bên phải, 4 bài hàng dưới. */
+.bgm-ticker{height:46px;overflow:hidden;background:#20160c}
+.news{--serif:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;padding-top:28px;padding-bottom:40px}
+.news .band{padding:0;margin:0;border:0;background:none}.news .wrap{padding:0;max-width:none}
+.news .sec-head{display:flex;justify-content:space-between;align-items:baseline;gap:16px;border:0;border-top:3px solid var(--ink);padding:12px 0 0;margin:0 0 18px;max-width:none}
+.news .sec-head h2,.news h3,.join h2{font-family:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;font-weight:700;letter-spacing:0;line-height:1.17;text-wrap:balance}
+.news .sec-head h2{font-size:26px;margin:0}.news .sec-head .kick{display:none}
+#journal .j-grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:22px 28px;align-items:start}
+#journal .jcard{display:block;border:0;padding:0;min-width:0;grid-column:span 3;color:var(--ink)}
+#journal .jcard[hidden]{display:none}
+#journal .jcard:hover{text-decoration:none}#journal .jcard:hover h3,.nrow:hover h3{text-decoration:underline}
+#journal .jcard .pic,.nrow .pic{display:block;margin-bottom:10px}
+#journal .pic img,.nrow img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover}
+.news .pic small{display:block;font-size:12px;line-height:1.35;color:var(--muted);margin-top:5px}
+#journal .jcard .tag,.nrow .tag{font-size:13px;letter-spacing:0;text-transform:none}
+#journal .jcard h3{font-size:19px;margin:3px 0 6px}#journal .jcard .date{font-size:13px;color:var(--muted)}
+#journal .jcard:nth-child(n+6){border-top:1px solid var(--line);padding-top:20px}
+#journal .jcard:has(.pic) p{display:none}
+#journal .jcard:nth-child(1){grid-column:1/9;grid-row:1/5}
+#journal .jcard:nth-child(1) .pic img{aspect-ratio:16/10}
+#journal .jcard:nth-child(1) h3{font-size:clamp(30px,3.5vw,42px);margin:4px 0 12px}
+#journal .jcard:nth-child(1) p{display:block;font-size:17px;line-height:1.55;max-width:65ch;margin:0 0 10px}
+#journal .jcard:nth-child(n+2):nth-child(-n+5){grid-column:9/13}
+#journal .jcard:nth-child(n+3):nth-child(-n+5){display:grid;grid-template-columns:120px minmax(0,1fr);column-gap:14px;align-content:start;border-top:1px solid var(--line);padding-top:16px}
+#journal .jcard:nth-child(n+3):nth-child(-n+5)>*{grid-column:2}
+#journal .jcard:nth-child(n+3):nth-child(-n+5)>.pic{grid-column:1;grid-row:1/6;margin:0}
+#journal .jcard:nth-child(n+3):nth-child(-n+5) h3{font-size:17px}
+.news [data-more]{margin-top:28px}
+.join{background:#20160c;color:#fff}.join .shell{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+.join h2{color:#fff;font-size:clamp(28px,3vw,38px);margin:0}.join p{color:#eadfce;margin:14px 0 22px;max-width:50ch}.join-text{padding:32px 0}
+.join .button{background:#dfb85a;color:#20160c;border-color:#dfb85a}.join img{display:block;width:100%;height:320px;object-fit:cover}
+.nrows{display:grid;grid-template-columns:1fr 1fr;gap:18px 40px}
+.nrow{display:grid;grid-template-columns:150px minmax(0,1fr);gap:16px;border-top:1px solid var(--line);padding-top:18px;color:var(--ink)}
+.nrow:nth-child(-n+2){border:0;padding:0}.nrow .pic{margin:0}.nrow h3{font-size:18px;margin:3px 0 0}.nrow:hover{text-decoration:none}
+.rail.rail-row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;padding-top:44px;padding-bottom:20px}.rail-row section{margin:0}
+@media(max-width:900px){#journal .jcard:nth-child(1),#journal .jcard:nth-child(n+2):nth-child(-n+5){grid-column:1/-1;grid-row:auto}#journal .jcard:nth-child(n+6){grid-column:span 6}
+.join .shell{grid-template-columns:minmax(0,1fr);gap:0;padding:0}.join-text{padding:28px 20px}.join img{height:220px}.nrows{grid-template-columns:minmax(0,1fr)}.nrow:nth-child(2){border-top:1px solid var(--line);padding-top:18px}.rail.rail-row{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:480px){#journal .j-grid{column-gap:14px}#journal .jcard:nth-child(n+6) h3{font-size:17px}.nrow{grid-template-columns:110px minmax(0,1fr)}}

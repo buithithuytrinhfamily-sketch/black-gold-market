@@ -6,10 +6,10 @@
   const feed = document.querySelector('#journal .j-grid');
   if (feed) {
     const cards = [...feed.querySelectorAll('.jcard')];
-    let shown = 6;
+    let shown = 9;
     const more = document.querySelector('[data-more]');
     const render = () => { cards.forEach((c, i) => c.hidden = i >= shown); more.hidden = shown >= cards.length; };
-    more.addEventListener('click', () => { const next = cards[shown]; shown += 6; render(); next?.focus(); });
+    more.addEventListener('click', () => { const next = cards[shown]; shown += 8; render(); next?.focus(); });
     render();
   }
   const library = document.querySelector('.journal-page .j-grid');
@@ -17,7 +17,7 @@
     const search = document.getElementById('article-search'), topic = document.getElementById('article-topic');
     const cards = [...library.querySelectorAll('.jcard')];
     const category = card => {
-      const title = card.querySelector('h3').textContent.toLowerCase();
+      const title = (card.dataset.seo || card.querySelector('h3').textContent).toLowerCase();
       if (/emotion|revenge|patience|psychology|discipline|overtrading|consistent|marathon|mentor|profit too early/.test(title)) return 'psychology';
       if (/risk|margin|lot|capital|drawdown|loss|broker|scam|withdraw|slippage|swap|spread|commission|requote|account|sizing|balance/.test(title)) return 'risk';
       return 'markets';
@@ -28,7 +28,7 @@
       let count = 0;
       const query = search.value.trim().toLowerCase();
       cards.forEach(card => {
-        card.hidden = !(card.textContent.toLowerCase().includes(query) && (topic.value === 'all' || category(card) === topic.value));
+        card.hidden = !((card.textContent + ' ' + (card.dataset.seo || '')).toLowerCase().includes(query) && (topic.value === 'all' || category(card) === topic.value));
         if (!card.hidden) count++;
       });
       document.getElementById('article-count').textContent = count ? `${count} of ${cards.length} articles` : 'No articles match. Try a different search or topic.';
