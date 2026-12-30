@@ -20,7 +20,7 @@ SITES = {
 }
 SAMEAS = {
     "blackgoldmarket.us": ["https://www.youtube.com/@black.gold.market-v6z", "https://www.instagram.com/black.gold.market", "https://t.me/s/BLACK_GOLDMARKET"],
-    "rextradingsignal.com": ["https://www.youtube.com/@REXTradingSignal1", "https://www.instagram.com/rextradingsignalss", "https://www.facebook.com/rextradingsignal", "https://t.me/s/REXTradingSignal"],
+    "rextradingsignal.com": ["https://www.youtube.com/@REXTradingSignal1", "https://www.facebook.com/rextradingsignal", "https://t.me/s/REXTradingSignal"],
 }
 MONTHS = ["January","February","March","April","May","June","July","August","September","October","November","December"]
 
