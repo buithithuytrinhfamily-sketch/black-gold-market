@@ -20,3 +20,5 @@
 @media(max-width:820px){.journal-page .portrait img{max-width:100%;height:auto}}
 /* Bang rong hon man hinh dien thoai thi cho cuon ngang trong long bai, thay vi day ca trang. */
 @media(max-width:700px){.article .body table{display:block;overflow-x:auto}}
+
+@media(max-width:700px){.mast-actions .mast-tg{width:100%;text-align:center;justify-content:center}}
