@@ -36,6 +36,7 @@
 
 ## Articles
 - [Allocated vs Unallocated Gold: What You Actually Own](https://blackgoldmarket.us/journal/allocated-vs-unallocated-gold.html): Allocated vs unallocated gold is the difference between a numbered bar and a claim on a counterparty. LBMA rules put a Good Delivery bar at 350 to 430 fine ounces.
+- [Are Trading Signals Legal? What the Rules Actually Say](https://blackgoldmarket.us/journal/are-trading-signals-legal.html): Are trading signals legal? A broadcast channel is usually exempt from US registration precisely because it is not advice to you. Here is what that exemption costs.
 - [COMEX vs Spot Gold Price, Why One Metal Has Two Numbers](https://blackgoldmarket.us/journal/comex-vs-spot-gold-price.html): COMEX vs spot gold price: spot is London metal now, COMEX is a 100 troy ounce contract for later, and at a 3.86% 3-month rate the 91 day carry works out at 0.976%.
 - [Commission vs Spread Forex: What Each Cost Model Actually Takes From a Gold Trade](https://blackgoldmarket.us/journal/commission-vs-spread-forex.html): Commission vs spread forex settled with arithmetic: the crossover rule, what each model costs per gold round turn, and why trade count matters more than either.
 - [Compound Trading for Beginners, and the Drag That Decides It](https://blackgoldmarket.us/journal/compound-trading-for-beginners.html): Compound trading for beginners: a 50 per cent loss needs a 100 per cent gain, and at 12 per cent monthly variation you need 1.038 per cent a month just to match cash.
